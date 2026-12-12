@@ -4,7 +4,7 @@ Local speech, voice and music: engines that run audio models, and the best free 
 
 ### Voicebox
 Link: https://github.com/jamiepine/voicebox
-Stars: ★ 62.6k
+Stars: ★ 62.7k
 What it does: Open-source AI voice studio: clone, dictate and create voiceovers locally.
 Use it when: You want a desktop app for voiceovers. Clone only voices you have consent for.
 Works with: macOS, Windows
@@ -20,7 +20,7 @@ Install: `brew install whisper-cpp`, then `whisper-cli -m ggml-small.bin -f audi
 
 ### OpenWhispr
 Link: https://github.com/OpenWhispr/openwhispr
-Stars: ★ 13.1k
+Stars: ★ 13.2k
 What it does: Hotkey voice dictation: speak and the text appears at your cursor, transcribed on your machine with Whisper or Parakeet, or by a cloud model with your own key. Also meeting transcription, notes and an MCP server. On-device use is free with no account; MIT.
 Use it when: You want to talk your prompts into a coding agent instead of typing them.
 Works with: Any app with a text field; macOS, Windows, Linux
@@ -28,7 +28,7 @@ Install: `brew install --cask openwhispr` or download from [releases](https://gi
 
 ### earshot
 Link: https://github.com/Leonxlnx/earshot
-Stars: ★ 6.9k
+Stars: ★ 7k
 What it does: Sound effects for coding agents: the agent asks in words and earshot renders a new take from 922 designs, most rebuilt in code from public-domain recordings. It can also listen to a sound file and describe it. Runs on your CPU and downloads nothing to make a sound; MCP server, Claude Code plugin and agent skills. MIT; everything it renders is yours to use, commercial too.
 Use it when: Your agent builds an app, game or video and needs UI sounds, foley or ambience without a stock-audio licence.
 Works with: Any MCP client or agent with skills support (Claude Code, Codex, Cursor and more); Needs: Python
@@ -44,7 +44,7 @@ Install: `pip install piper-tts`, `python3 -m piper.download_voices en_US-lessac
 
 ### audio.cpp
 Link: https://github.com/0xShug0/audio.cpp
-Stars: ★ 4.7k
+Stars: ★ 4.8k
 What it does: All-in-one C++ engine for local audio models: text-to-speech, voice cloning, speech recognition, music generation, voice conversion and separation, across 150+ model families, with a CLI, a server API and a web UI.
 Use it when: You want one local tool for many audio models instead of a Python environment per model. Each model keeps its own licence; check its licence list before commercial use.
 Works with: macOS, Linux, Windows; CPU, CUDA, Metal, Vulkan, HIP, SYCL; browser via WebGPU
@@ -52,7 +52,7 @@ Install: `brew tap 0xShug0/audio-cpp`, `brew trust 0xShug0/audio-cpp`, then `bre
 
 ### Mimvox
 Link: https://github.com/tarpetos/mimvox
-Stars: ★ 2k
+Stars: ★ 2.1k
 What it does: Desktop app that clones your own voice locally, then speaks any text in 60+ languages and dubs videos into another language in your voice. No account, no telemetry, offline after setup. New project (November 2026), early version; PolyForm Noncommercial code and CC BY-NC voice models, so personal non-commercial use only.
 Use it when: You want text-to-speech or dubbing in your own voice without uploading recordings. Clone only voices you have consent for.
 Works with: Windows, Linux, macOS (Apple Silicon); NVIDIA GPU with 8 GB+ recommended

@@ -2,7 +2,7 @@
 
 ### LLMs from Scratch
 Link: https://github.com/rasbt/LLMs-from-scratch
-Stars: ★ 109.8k
+Stars: ★ 109.9k
 What it does: Builds a ChatGPT-like model in PyTorch, step by step.
 Use it when: You want to understand how LLMs work.
 Works with: Python, PyTorch
@@ -18,7 +18,7 @@ Start: Read on GitHub
 
 ### AI Engineering from Scratch
 Link: https://github.com/rohitg00/ai-engineering-from-scratch
-Stars: ★ 83k
+Stars: ★ 83.1k
 What it does: 542 lessons in 20 phases: build model internals, retrieval pipelines and agent runtimes yourself, in Python, TypeScript, Rust, Julia and Go.
 Use it when: You want to understand AI engineering by building it, not just calling APIs.
 Works with: Website, your coding agent, or local code
@@ -26,7 +26,7 @@ Start: aiengineeringfromscratch.com, or `npx skills add rohitg00/ai-engineering-
 
 ### AI Agents for Beginners
 Link: https://github.com/microsoft/ai-agents-for-beginners
-Stars: ★ 82.8k
+Stars: ★ 83k
 What it does: Microsoft's 18-lesson course on building AI agents.
 Use it when: You are new to building agents.
 Works with: Python
@@ -74,7 +74,7 @@ Start: Read on GitHub
 
 ### Claude Cookbooks
 Link: https://github.com/anthropics/claude-cookbooks
-Stars: ★ 56.1k
+Stars: ★ 56.2k
 What it does: Anthropic's notebooks and recipes for using Claude.
 Use it when: You build with the Claude API and want working examples.
 Works with: Python, Claude API
