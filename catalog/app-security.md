@@ -4,7 +4,7 @@ Run the AI pentesters (PentAGI, HexStrike AI, Strix, ARTEX, Claude BugHunter) an
 
 ### Security Audit Skill
 Link: https://github.com/cloudflare/security-audit-skill
-Stars: ★ 86.1k
+Stars: ★ 86.9k
 What it does: Cloudflare's skill for multi-phase security audits with independently verified, machine-readable findings.
 Use it when: You want your agent to audit your own code with fewer false positives.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
@@ -12,7 +12,7 @@ Install: `npx skills add https://github.com/cloudflare/security-audit-skill`
 
 ### Strix
 Link: https://github.com/usestrix/strix
-Stars: ★ 80.2k
+Stars: ★ 80.3k
 What it does: AI agents that pentest your app, confirm findings with proof-of-concepts and suggest fixes.
 Use it when: You want an AI pentest of your own app before release.
 Works with: Local code or URL; Docker
@@ -20,7 +20,7 @@ Install: `curl -sSL https://strix.ai/install | bash`, then `strix --target ./app
 
 ### Shannon
 Link: https://github.com/KeygraphHQ/shannon
-Stars: ★ 53.1k
+Stars: ★ 53.3k
 What it does: Autonomous AI pentester for web apps and APIs: reads your source, finds attack paths and runs real exploits to prove each finding. AGPL; Keygraph sells paid tiers.
 Use it when: You want proof-backed findings on an app you own before it ships.
 Works with: Anthropic, OpenAI, Bedrock and other providers; Docker, Node 22+
@@ -36,7 +36,7 @@ Install: `brew install trivy`
 
 ### ARTEX
 Link: https://github.com/BaaRai/ARTEX
-Stars: ★ 38.9k
+Stars: ★ 40k
 What it does: Self-hosted, model-agnostic autonomous pentesting system with evidence-backed findings. AGPL.
 Use it when: You want an autonomous pentest of your own systems with proof for every finding.
 Works with: Docker; any model provider
@@ -44,7 +44,7 @@ Install: `git clone https://github.com/BaaRai/ARTEX.git` then `docker compose up
 
 ### Claude BugHunter
 Link: https://github.com/elementalsouls/Claude-BugHunter
-Stars: ★ 37.8k
+Stars: ★ 38.1k
 What it does: 84 skills and 15 commands for bug hunting and red-team work, built from 681 disclosed reports.
 Use it when: You do authorised bug bounty or red-team work with Claude Code.
 Works with: Claude Code, Codex, OpenCode, Hermes Agent, Antigravity (plain SKILL.md skills)
@@ -60,7 +60,7 @@ Install: Download its `docker-compose.yml` and `.env`, then `docker compose up -
 
 ### Nuclei
 Link: https://github.com/projectdiscovery/nuclei
-Stars: ★ 33.7k
+Stars: ★ 33.8k
 What it does: Template-driven scanner for known vulnerabilities in web apps, APIs, networks, DNS and cloud.
 Use it when: You want to check a deployed app against thousands of community-written exploit templates.
 Works with: Any target you are authorised to scan
@@ -100,7 +100,7 @@ Install: `git clone https://github.com/0x4m4/hexstrike-ai.git` then `pip install
 
 ### BLA
 Link: https://github.com/qybaihe/bla
-Stars: ★ 8.7k
+Stars: ★ 8.8k
 What it does: MCP server and CLI that hardens release builds (JS/TS bundles, Electron ASAR, WASM, Python, native binaries, model files) against AI reverse-engineering agents with decoys and obfuscation. Launched October 2026; its benchmarks are the authors' own.
 Use it when: You ship closed-source builds and want AI agents to struggle to clone your logic. Run your own tests on the hardened output before shipping.
 Works with: Claude Code, Codex, Cursor and any MCP client; Needs: Node 22+
