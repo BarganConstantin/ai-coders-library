@@ -4,7 +4,7 @@ Run the AI pentesters (PentAGI, HexStrike AI, Strix, ARTEX, Claude BugHunter) an
 
 ### Security Audit Skill
 Link: https://github.com/cloudflare/security-audit-skill
-Stars: ★ 86.9k
+Stars: ★ 87.6k
 What it does: Cloudflare's skill for multi-phase security audits with independently verified, machine-readable findings.
 Use it when: You want your agent to audit your own code with fewer false positives.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
@@ -12,7 +12,7 @@ Install: `npx skills add https://github.com/cloudflare/security-audit-skill`
 
 ### Strix
 Link: https://github.com/usestrix/strix
-Stars: ★ 80.3k
+Stars: ★ 80.4k
 What it does: AI agents that pentest your app, confirm findings with proof-of-concepts and suggest fixes.
 Use it when: You want an AI pentest of your own app before release.
 Works with: Local code or URL; Docker
@@ -20,11 +20,19 @@ Install: `curl -sSL https://strix.ai/install | bash`, then `strix --target ./app
 
 ### Shannon
 Link: https://github.com/KeygraphHQ/shannon
-Stars: ★ 53.3k
+Stars: ★ 54k
 What it does: Autonomous AI pentester for web apps and APIs: reads your source, finds attack paths and runs real exploits to prove each finding. AGPL; Keygraph sells paid tiers.
 Use it when: You want proof-backed findings on an app you own before it ships.
 Works with: Anthropic, OpenAI, Bedrock and other providers; Docker, Node 22+
 Install: `npx @keygraph/shannon@latest`
+
+### ARTEX
+Link: https://github.com/BaaRai/ARTEX
+Stars: ★ 41.4k
+What it does: Self-hosted, model-agnostic autonomous pentesting system with evidence-backed findings. AGPL.
+Use it when: You want an autonomous pentest of your own systems with proof for every finding.
+Works with: Docker; any model provider
+Install: `git clone https://github.com/BaaRai/ARTEX.git` then `docker compose up -d --build`
 
 ### Trivy
 Link: https://github.com/aquasecurity/trivy
@@ -34,17 +42,9 @@ Use it when: Your assistant adds dependencies or writes Dockerfiles and Terrafor
 Works with: Repos, images, K8s, IaC, CI
 Install: `brew install trivy`
 
-### ARTEX
-Link: https://github.com/BaaRai/ARTEX
-Stars: ★ 40k
-What it does: Self-hosted, model-agnostic autonomous pentesting system with evidence-backed findings. AGPL.
-Use it when: You want an autonomous pentest of your own systems with proof for every finding.
-Works with: Docker; any model provider
-Install: `git clone https://github.com/BaaRai/ARTEX.git` then `docker compose up -d --build`
-
 ### Claude BugHunter
 Link: https://github.com/elementalsouls/Claude-BugHunter
-Stars: ★ 38.1k
+Stars: ★ 38.4k
 What it does: 84 skills and 15 commands for bug hunting and red-team work, built from 681 disclosed reports.
 Use it when: You do authorised bug bounty or red-team work with Claude Code.
 Works with: Claude Code, Codex, OpenCode, Hermes Agent, Antigravity (plain SKILL.md skills)
@@ -52,7 +52,7 @@ Install: `/plugin marketplace add elementalsouls/Claude-BugHunter` then `/plugin
 
 ### PentAGI
 Link: https://github.com/vxcontrol/pentagi
-Stars: ★ 36.1k
+Stars: ★ 36.2k
 What it does: Fully autonomous multi-agent penetration testing system with its own web UI and toolset.
 Use it when: You run security assessments and want an autonomous agent team doing the legwork.
 Works with: Docker; OpenAI, Anthropic, Ollama, Bedrock and others
@@ -84,7 +84,7 @@ Install: `brew install semgrep` or `pip install semgrep`
 
 ### ZAP
 Link: https://github.com/zaproxy/zaproxy
-Stars: ★ 16.4k
+Stars: ★ 16.5k
 What it does: Dynamic web app scanner and intercepting proxy (OWASP's classic DAST).
 Use it when: You want to scan a running web app for XSS, injection and header issues.
 Works with: Any web app; Docker, CI
@@ -92,7 +92,7 @@ Install: `docker run -t zaproxy/zap-stable zap-baseline.py -t https://your.app`
 
 ### HexStrike AI
 Link: https://github.com/0x4m4/hexstrike-ai
-Stars: ★ 14.4k
+Stars: ★ 14.5k
 What it does: MCP server that lets your AI agent run 150+ security tools for pentesting and bug bounty work.
 Use it when: You want Claude or another MCP client to drive nmap, sqlmap and similar tools for you.
 Works with: Any MCP client

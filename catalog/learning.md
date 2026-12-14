@@ -2,7 +2,7 @@
 
 ### LLMs from Scratch
 Link: https://github.com/rasbt/LLMs-from-scratch
-Stars: ★ 109.9k
+Stars: ★ 110k
 What it does: Builds a ChatGPT-like model in PyTorch, step by step.
 Use it when: You want to understand how LLMs work.
 Works with: Python, PyTorch
@@ -10,7 +10,7 @@ Start: Read on GitHub
 
 ### Awesome MCP Servers
 Link: https://github.com/punkpeye/awesome-mcp-servers
-Stars: ★ 99.1k
+Stars: ★ 99.2k
 What it does: Large list of MCP servers.
 Use it when: You are looking for an MCP server for a specific service.
 Works with: Any MCP client
@@ -26,7 +26,7 @@ Start: aiengineeringfromscratch.com, or `npx skills add rohitg00/ai-engineering-
 
 ### AI Agents for Beginners
 Link: https://github.com/microsoft/ai-agents-for-beginners
-Stars: ★ 83.1k
+Stars: ★ 83.2k
 What it does: Microsoft's 18-lesson course on building AI agents.
 Use it when: You are new to building agents.
 Works with: Python
@@ -34,7 +34,7 @@ Start: Read on GitHub
 
 ### Learn Claude Code
 Link: https://github.com/shareAI-lab/learn-claude-code
-Stars: ★ 81.6k
+Stars: ★ 81.7k
 What it does: Builds a nano Claude Code-like agent harness from zero, step by step.
 Use it when: You want to understand how coding agents work inside.
 Works with: Python

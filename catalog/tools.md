@@ -2,7 +2,7 @@
 
 ### REA
 Link: https://github.com/morluto/rea
-Stars: ★ 498.3k
+Stars: ★ 499.4k
 What it does: Reverse engineering with agents, from app behaviour down to native binaries.
 Use it when: You need to understand a binary, app bundle or web app you do not have the source for.
 Works with: Any MCP client (Claude Code, Codex, Cursor and more)
@@ -10,7 +10,7 @@ Install: `npx rea-agents setup`
 
 ### Firecrawl
 Link: https://github.com/firecrawl/firecrawl
-Stars: ★ 220k
+Stars: ★ 220.4k
 What it does: Search, scrape and crawl the web into clean data for agents. AGPL; self-hosting is free, the hosted API is paid.
 Use it when: Your agent needs reliable web pages, search results or site crawls as input.
 Works with: Any agent; CLI, API, MCP
@@ -18,7 +18,7 @@ Install: `npx -y firecrawl-cli@latest scrape https://example.com`
 
 ### n8n
 Link: https://github.com/n8n-io/n8n
-Stars: ★ 214k
+Stars: ★ 214.2k
 What it does: Workflow automation with native AI steps and 400+ integrations. Fair-code licence: free to self-host for your own use.
 Use it when: You want to wire AI into business workflows visually.
 Works with: Self-host or cloud
@@ -26,7 +26,7 @@ Install: `docker run -it --rm -p 5678:5678 docker.n8n.io/n8nio/n8n`
 
 ### MarkItDown
 Link: https://github.com/microsoft/markitdown
-Stars: ★ 201.4k
+Stars: ★ 201.9k
 What it does: Converts PDF, Word, PowerPoint, Excel and more to Markdown for LLMs.
 Use it when: You need to feed office documents to an agent.
 Works with: Python; MCP
@@ -34,7 +34,7 @@ Install: `pip install 'markitdown[all]'`
 
 ### Ollama
 Link: https://github.com/ollama/ollama
-Stars: ★ 190.1k
+Stars: ★ 190.2k
 What it does: Runs open models locally with one command.
 Use it when: You want a local model for privacy, offline work or zero API cost.
 Works with: macOS, Linux, Windows
@@ -42,7 +42,7 @@ Install: `curl -fsSL https://ollama.com/install.sh | sh`
 
 ### Orca
 Link: https://github.com/stablyai/orca
-Stars: ★ 179.4k
+Stars: ★ 182.7k
 What it does: Runs a fleet of agents on your own subscriptions, on desktop, mobile or a remote runtime.
 Use it when: You want many agents working in parallel without paying for API usage.
 Works with: Claude Code, Codex, Grok and others
@@ -50,31 +50,31 @@ Install: `brew install --cask stablyai/orca/orca`
 
 ### Dify
 Link: https://github.com/langgenius/dify
-Stars: ★ 163k
+Stars: ★ 163.1k
 What it does: Platform for agentic workflows and RAG pipelines. Modified Apache licence.
 Use it when: You want to build and host an LLM app without writing a backend.
 Works with: Self-host or cloud
 Install: Clone, then `docker compose up -d` in `docker/`
 
-### Open WebUI
-Link: https://github.com/open-webui/open-webui
-Stars: ★ 161k
-What it does: Self-hosted chat interface for Ollama and any OpenAI-compatible API, with document chat, web search and multi-user accounts. Its licence requires keeping the "Open WebUI" branding above 50 users.
-Use it when: You want a ChatGPT-style front end for your local models, for yourself or a team.
-Works with: Ollama, llama.cpp server, vLLM, LiteLLM and other OpenAI-compatible APIs; Docker or pip
-Install: `docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main`, or `pip install open-webui`, then `open-webui serve`
-
 ### CC Switch
 Link: https://github.com/farion1231/cc-switch
-Stars: ★ 160.9k
+Stars: ★ 161.2k
 What it does: Desktop app to manage providers, MCP servers and skills across Claude Code, Codex, OpenCode and others.
 Use it when: You switch between agents or model providers often.
 Works with: macOS, Windows, Linux
 Install: `brew install --cask cc-switch`
 
+### Open WebUI
+Link: https://github.com/open-webui/open-webui
+Stars: ★ 161.1k
+What it does: Self-hosted chat interface for Ollama and any OpenAI-compatible API, with document chat, web search and multi-user accounts. Its licence requires keeping the "Open WebUI" branding above 50 users.
+Use it when: You want a ChatGPT-style front end for your local models, for yourself or a team.
+Works with: Ollama, llama.cpp server, vLLM, LiteLLM and other OpenAI-compatible APIs; Docker or pip
+Install: `docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main`, or `pip install open-webui`, then `open-webui serve`
+
 ### llama.cpp
 Link: https://github.com/ggml-org/llama.cpp
-Stars: ★ 139.1k
+Stars: ★ 139.2k
 What it does: Fast LLM inference in C/C++ on almost any hardware.
 Use it when: You want maximum control and speed running local models.
 Works with: CPU, CUDA, Metal, Vulkan
@@ -82,7 +82,7 @@ Install: `curl -LsSf https://llama.app/install.sh | sh`
 
 ### Browser Use
 Link: https://github.com/browser-use/browser-use
-Stars: ★ 123.4k
+Stars: ★ 123.5k
 What it does: Python library for AI browser agents.
 Use it when: You build an app or script where an AI drives a browser.
 Works with: Python
@@ -90,7 +90,7 @@ Install: `pip install browser-use`
 
 ### claude-mem
 Link: https://github.com/thedotmack/claude-mem
-Stars: ★ 122.8k
+Stars: ★ 122.9k
 What it does: Captures what your agent does, compresses it, and brings the relevant parts back next session.
 Use it when: Your agent forgets everything between sessions.
 Works with: Claude Code, Codex, Cursor, OpenCode, Antigravity CLI and more
@@ -98,7 +98,7 @@ Install: `npx claude-mem install`
 
 ### Agent-Reach
 Link: https://github.com/Panniantong/Agent-Reach
-Stars: ★ 120k
+Stars: ★ 120.3k
 What it does: One CLI for your agent to read and search X, Reddit, YouTube, GitHub and more without API fees.
 Use it when: Your agent needs social and video sites as sources.
 Works with: Any agent that runs shell commands (Claude Code, Codex, OpenClaw, Hermes Agent and more)
@@ -106,7 +106,7 @@ Install: See its README
 
 ### Playwright
 Link: https://github.com/microsoft/playwright
-Stars: ★ 102.4k
+Stars: ★ 102.5k
 What it does: Web testing and automation across Chromium, Firefox and WebKit.
 Use it when: You want your agent to write and run real end-to-end tests.
 Works with: Node, Python, Java, .NET
@@ -114,7 +114,7 @@ Install: `npm init playwright@latest`
 
 ### T3 Code
 Link: https://github.com/pingdotgg/t3code
-Stars: ★ 99.1k
+Stars: ★ 100.5k
 What it does: Control Claude Code, Codex and other agents from any computer or phone.
 Use it when: You want to check on or steer your agents when you are away from your desk.
 Works with: Claude Code, Codex
@@ -138,7 +138,7 @@ Install: `git clone https://github.com/infiniflow/ragflow.git`, `cd ragflow/dock
 
 ### Home Assistant
 Link: https://github.com/home-assistant/core
-Stars: ★ 92.8k
+Stars: ★ 92.9k
 What it does: Open-source home automation that runs locally, including a local voice pipeline: speech-to-text, an LLM, then text-to-speech (for example Whisper, Ollama and Piper over the Wyoming protocol).
 Use it when: You want voice control and automations at home with no cloud, driven by your own models.
 Works with: Home Assistant OS, Docker; Ollama
@@ -146,7 +146,7 @@ Install: Home Assistant OS or Docker, following home-assistant.io/installation
 
 ### MCP reference servers
 Link: https://github.com/modelcontextprotocol/servers
-Stars: ★ 92.8k
+Stars: ★ 92.9k
 What it does: Official reference MCP servers: filesystem, git, memory, fetch and more.
 Use it when: You want trusted basic MCP servers, or examples for writing your own.
 Works with: Any MCP client
@@ -154,7 +154,7 @@ Install: `npx -y @modelcontextprotocol/server-memory` (one per server)
 
 ### RTK
 Link: https://github.com/rtk-ai/rtk
-Stars: ★ 89.8k
+Stars: ★ 89.9k
 What it does: CLI proxy that cuts token use 60-90% on common dev commands.
 Use it when: Your agent burns context on noisy command output.
 Works with: Any agent that runs shell commands
@@ -162,7 +162,7 @@ Install: `brew install rtk`
 
 ### Crawl4AI
 Link: https://github.com/unclecode/crawl4ai
-Stars: ★ 88.9k
+Stars: ★ 89k
 What it does: Open-source web crawler and scraper that outputs LLM-ready Markdown.
 Use it when: Your agent needs web pages as clean input and you want to self-host.
 Works with: Python; MCP
@@ -170,7 +170,7 @@ Install: `pip install -U crawl4ai`
 
 ### PPT Master
 Link: https://github.com/hugohe3/ppt-master
-Stars: ★ 84.4k
+Stars: ★ 84.6k
 What it does: Turns a document or topic into a native PowerPoint deck with real shapes, transitions and animations you can edit, not pictures of slides.
 Use it when: You need editable decks from reports or notes.
 Works with: Any agent with skills support: Claude Code (tested most), Codex, Cursor, Gemini CLI, Antigravity and more; Needs: Python 3.10+
@@ -178,7 +178,7 @@ Install: `/plugin marketplace add hugohe3/ppt-master`, then `/plugin install ppt
 
 ### Unsloth
 Link: https://github.com/unslothai/unsloth
-Stars: ★ 83.8k
+Stars: ★ 84k
 What it does: Fine-tunes and runs open models (Gemma, Llama, Qwen and others) faster and with less GPU memory; code library, web UI and desktop app.
 Use it when: You want an open model tuned on your own data, on your own GPU or free Colab.
 Works with: NVIDIA GPUs, Colab; exports GGUF for Ollama and llama.cpp
@@ -194,7 +194,7 @@ Install: Desktop app from affine.pro/download
 
 ### Headroom
 Link: https://github.com/headroomlabs-ai/headroom
-Stars: ★ 82k
+Stars: ★ 82.1k
 What it does: Compresses tool output, logs, files and RAG chunks before they reach the model.
 Use it when: You want fewer tokens per agent turn without losing accuracy.
 Works with: Python; coding agents
@@ -210,7 +210,7 @@ Install: See its README
 
 ### CodeGraph
 Link: https://github.com/colbymchenry/codegraph
-Stars: ★ 80.1k
+Stars: ★ 80.2k
 What it does: Pre-indexed code knowledge graph that stays in sync with your code.
 Use it when: Your agent spends many turns searching a large codebase.
 Works with: Claude Code, Cursor, Codex, OpenCode, Gemini CLI, Antigravity, Copilot, Kiro and more
@@ -218,7 +218,7 @@ Install: `npm i -g @colbymchenry/codegraph`
 
 ### Hindsight
 Link: https://github.com/vectorize-io/hindsight
-Stars: ★ 72.5k
+Stars: ★ 73.2k
 What it does: Memory for agents that learns over time instead of only recalling past chats, with an API, a UI and an MCP server.
 Use it when: Your agent should remember users and lessons across sessions.
 Works with: 25+ LLM providers including Ollama; Python, TypeScript, MCP, coding agents
@@ -226,7 +226,7 @@ Install: `docker run -it --pull always --name hindsight -p 8888:8888 -p 9999:999
 
 ### Docling
 Link: https://github.com/docling-project/docling
-Stars: ★ 71.9k
+Stars: ★ 72k
 What it does: Parses documents, including layout and tables, into AI-ready formats.
 Use it when: You need accurate structure from complex PDFs, not just text.
 Works with: Python; MCP
@@ -242,7 +242,7 @@ Install: `curl -fsSL https://get.omo.dev/install.sh | bash`, then `omo`; or `npm
 
 ### Mem0
 Link: https://github.com/mem0ai/mem0
-Stars: ★ 70.4k
+Stars: ★ 70.5k
 What it does: Memory layer for AI agents and apps.
 Use it when: You build an AI product that should remember users across conversations.
 Works with: Python, Node; CLI
@@ -250,7 +250,7 @@ Install: `pip install mem0ai`
 
 ### Context7
 Link: https://github.com/upstash/context7
-Stars: ★ 66.3k
+Stars: ★ 66.4k
 What it does: Feeds agents up-to-date library documentation.
 Use it when: Your agent writes code against outdated APIs.
 Works with: Any MCP client (Claude Code, Codex, Cursor and more)
@@ -258,7 +258,7 @@ Install: `npx ctx7 setup`
 
 ### LiteLLM
 Link: https://github.com/BerriAI/litellm
-Stars: ★ 65k
+Stars: ★ 65.1k
 What it does: AI gateway: call 100+ model APIs in one format, with cost tracking and fallbacks.
 Use it when: Your app or team uses several model providers.
 Works with: Python SDK, proxy server
@@ -274,7 +274,7 @@ Install: `npm i chrome-devtools-mcp@latest -g`
 
 ### CrewAI
 Link: https://github.com/crewAIInc/crewAI
-Stars: ★ 61.8k
+Stars: ★ 61.9k
 What it does: Python framework for teams of agents with roles, tasks and flows. MIT; the company sells a hosted AMP suite.
 Use it when: You build an app where several agents split up a job.
 Works with: Python; most model providers and local models
@@ -290,31 +290,31 @@ Install: `uv tool install mempalace`
 
 ### Open Code Review
 Link: https://github.com/alibaba/open-code-review
-Stars: ★ 59.3k
+Stars: ★ 59.4k
 What it does: Code review tool combining deterministic checks with an LLM agent, with line-level findings.
 Use it when: You want automated AI review on every pull request.
 Works with: CLI, CI; agent skill
 Install: `npm install -g @alibaba-group/open-code-review`
 
-### agent-browser
-Link: https://github.com/vercel-labs/agent-browser
-Stars: ★ 56.2k
-What it does: Browser automation CLI designed for AI agents.
-Use it when: You want your agent to click through a web app from the shell.
-Works with: Any agent that runs shell commands
-Install: `npm install -g agent-browser`
-
 ### colibri
 Link: https://github.com/JustVugg/colibri
-Stars: ★ 56.2k
+Stars: ★ 56.4k
 What it does: Inference engine in C for large MoE models: hot experts on GPU, warm in RAM, cold streamed from NVMe.
 Use it when: You want to run a frontier open-weights model locally on hardware that cannot hold it in VRAM.
 Works with: CUDA, Vulkan, macOS
 Install: `git clone https://github.com/JustVugg/colibri`, then build per its README
 
+### agent-browser
+Link: https://github.com/vercel-labs/agent-browser
+Stars: ★ 56.3k
+What it does: Browser automation CLI designed for AI agents.
+Use it when: You want your agent to click through a web app from the shell.
+Works with: Any agent that runs shell commands
+Install: `npm install -g agent-browser`
+
 ### herdr
 Link: https://github.com/herdrdev/herdr
-Stars: ★ 55.4k
+Stars: ★ 55.5k
 What it does: Terminal workspace for coding agents: sessions keep running when you detach or lose SSH, every pane shows working, blocked or idle, and agents can spawn and prompt each other.
 Use it when: You run several agents at once, or on remote machines, and lose track of which one is waiting on you.
 Works with: Claude Code, Codex, Cursor, OpenCode and other terminal agents; macOS, Linux, Windows
@@ -346,7 +346,7 @@ Install: `docker run -d -p 3000:3000 -v vane-data:/home/vane/data --name vane it
 
 ### Laya
 Link: https://github.com/NandhaKishorM/laya
-Stars: ★ 36.3k
+Stars: ★ 36.4k
 What it does: Open-weights decision engine: one forward pass turns text, images, audio or video into a typed choice, score or yes/no with calibrated probabilities and an abstain flag, in 100+ languages. The default reader is Qwen3.5-0.8B (Apache-2.0); the optional Gemma reader is under Google's Gemma terms.
 Use it when: Your agent or workflow needs a fast, local, calibrated decision (route, classify, gate) instead of prompting an LLM and parsing its answer.
 Works with: Python 3.10+, CLI; Hugging Face checkpoints, runs offline after the first download
@@ -362,7 +362,7 @@ Install: `docker run -p 6333:6333 qdrant/qdrant`
 
 ### Cua
 Link: https://github.com/trycua/cua
-Stars: ★ 35.6k
+Stars: ★ 35.8k
 What it does: Open-source computer-use drivers, cross-OS sandboxes and benchmarks.
 Use it when: You build or test agents that operate a full desktop, not just a terminal.
 Works with: macOS, Linux, Windows sandboxes
@@ -386,7 +386,7 @@ Install: `pip install openai-agents`
 
 ### OpenSEO
 Link: https://github.com/every-app/open-seo
-Stars: ★ 30.5k
+Stars: ★ 30.6k
 What it does: Open-source alternative to Semrush and Ahrefs: keyword research, rank tracking, backlinks, site audits and AI visibility, with its own MCP server and agent skills. SEO data needs a DataForSEO API key, paid per request, or the $10/month hosted plan. MIT.
 Use it when: You want your agent to do SEO research and audits with real data instead of guesses.
 Works with: Claude Code, Codex, ChatGPT, OpenClaw, Hermes and other MCP clients; self-host on Cloudflare or Docker
@@ -394,7 +394,7 @@ Install: `npm install -g everyapp` then `everyapp install https://github.com/eve
 
 ### Harness²
 Link: https://github.com/google-research/harness2
-Stars: ★ 28.5k
+Stars: ★ 28.8k
 What it does: Google Research framework that improves an agent's harness (prompts, tools, memory, skills) for each new task by proposing edits, probing them and keeping what works, while model weights stay fixed. A research release with benchmarks, not a product. Apache-2.0.
 Use it when: You build or tune an agent harness and want to measure and improve it automatically.
 Works with: Codex and OpenCode as executors; JobBench, LAB and WorkBuddy-Bench
@@ -402,11 +402,19 @@ Install: `git clone https://github.com/google-research/harness2 && cd harness2 &
 
 ### XERJ
 Link: https://github.com/xerj-org/xerj
-Stars: ★ 27.1k
+Stars: ★ 27.3k
 What it does: AI search engine and MCP server in one Rust binary: indexes code, docs, logs and JSONL, and answers questions by running a small query program over the facts instead of asking an LLM to write every answer.
 Use it when: Your agents need fast, cheap search over your code and docs.
 Works with: MCP clients such as Claude Code and Codex; Linux, macOS, Windows
 Install: `curl -fsSL https://xerj.org/get | sh`
+
+### Forma
+Link: https://github.com/wrong-nebula/forma
+Stars: ★ 26k
+What it does: Pure-Rust headless 3D modeling engine built for AI agents, as a 2 MB binary or WASM: a short pipe language for shapes and booleans, GLB/OBJ/STL import and export, and studio renders without a GPU, with a CLI and MCP server. Replaces headless Blender for mesh modeling, not for animation or rendering. New project (December 2026). GPL-3.0.
+Use it when: Your agent needs to model simple 3D parts or props fast, without installing Blender.
+Works with: Claude Code, Codex, Cursor and other MCP clients; macOS, Linux, Windows, browser
+Install: `npx -y forma-3d eval --out part.glb --render part.png`, or `cargo build --release` from the repo
 
 ### TOON
 Link: https://github.com/toon-format/toon
@@ -416,17 +424,9 @@ Use it when: You send lists of records or tabular data to a model and want a sma
 Works with: TypeScript/JS library and CLI; ports in other languages
 Install: `npm install @toon-format/toon`
 
-### Forma
-Link: https://github.com/wrong-nebula/forma
-Stars: ★ 23k
-What it does: Pure-Rust headless 3D modeling engine built for AI agents, as a 2 MB binary or WASM: a short pipe language for shapes and booleans, GLB/OBJ/STL import and export, and studio renders without a GPU, with a CLI and MCP server. Replaces headless Blender for mesh modeling, not for animation or rendering. New project (December 2026). GPL-3.0.
-Use it when: Your agent needs to model simple 3D parts or props fast, without installing Blender.
-Works with: Claude Code, Codex, Cursor and other MCP clients; macOS, Linux, Windows, browser
-Install: `npx -y forma-3d eval --out part.glb --render part.png`, or `cargo build --release` from the repo
-
 ### Google ADK
 Link: https://github.com/google/adk-python
-Stars: ★ 22.6k
+Stars: ★ 22.7k
 What it does: Google's Agent Development Kit: build, evaluate and deploy agents and multi-agent systems in code.
 Use it when: You build agents in Python and want evals and deployment included.
 Works with: Python; Gemini and other models
@@ -434,7 +434,7 @@ Install: `pip install google-adk`
 
 ### OpenShell
 Link: https://github.com/ai-openshell/openshell
-Stars: ★ 22.4k
+Stars: ★ 22.5k
 What it does: Safe, private sandbox runtime for autonomous agents, on your machine or cluster.
 Use it when: You let agents run unattended and want them fenced off from the rest of your system.
 Works with: Any agent
@@ -498,7 +498,7 @@ Install: `git clone https://github.com/jaredpalmer/kev && cd kev && uv sync --ex
 
 ### Phone Harness
 Link: https://github.com/phone-harness/phone-harness
-Stars: ★ 7.3k
+Stars: ★ 7.4k
 What it does: Lets your coding agent see and use your real phone: tap, type, scroll and read the screen, with nothing installed on the phone. The company also sells hosted cloud phones.
 Use it when: You build a mobile app and want your agent to test it on a real device, or to run phone tasks for you. It can tap anything, purchases included, so use a test phone or watch it.
 Works with: Any agent that runs shell commands (Claude Code, Codex and more); MCP for cloud phones; iPhone through macOS iPhone Mirroring, Android over adb
@@ -506,7 +506,7 @@ Install: `uv tool install --python 3.12 phone-harness`, then `phone-harness doct
 
 ### Openverse
 Link: https://github.com/WordPress/openverse
-Stars: ★ 1.1k
+Stars: ★ 1.2k
 What it does: WordPress's search engine and free API for openly licensed images and audio, including CC0 sound effects from Freesound. Each result carries its licence and a ready-made credit line. MIT.
 Use it when: Your agent needs real images or recorded sounds it may reuse, with the licence and credit attached.
 Works with: Any agent that can call an HTTP API; browser at openverse.org
@@ -514,7 +514,7 @@ Install: `curl "https://api.openverse.org/v1/audio/?q=whoosh&license_type=commer
 
 ### ClickHouse Loom
 Link: https://github.com/ClickHouse/loom
-Stars: ★ 324
+Stars: ★ 328
 What it does: Self-hosted memory server for coding agents, from ClickHouse: lessons stay linked to the functions and files they name and are flagged when that code changes; it also serves a code index, document search and run history. Apache-2.0. Runs without keys on a small local embedding model; add an LLM key in Settings for summaries and answers. Sends daily adoption reports to ClickHouse by default (install ID, version, and active accounts per user email domain); set `LOOM_ADOPTION_TELEMETRY_ENABLED=false` to stop them.
 Use it when: Your agents relearn the same lessons about your codebase each session, or saved notes go stale after a refactor.
 Works with: Claude Code and Codex plugins (show a file's lessons before an edit); any MCP client, Cursor included; Needs: Docker with Compose v2
