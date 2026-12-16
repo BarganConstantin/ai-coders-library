@@ -4,7 +4,7 @@ Run the AI pentesters (PentAGI, HexStrike AI, Strix, ARTEX, Claude BugHunter) an
 
 ### Security Audit Skill
 Link: https://github.com/cloudflare/security-audit-skill
-Stars: ★ 88k
+Stars: ★ 88.2k
 What it does: Cloudflare's skill for multi-phase security audits with independently verified, machine-readable findings.
 Use it when: You want your agent to audit your own code with fewer false positives.
 Works with: Any agent with skills support (Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more)
@@ -12,7 +12,7 @@ Install: `npx skills add https://github.com/cloudflare/security-audit-skill`
 
 ### Strix
 Link: https://github.com/usestrix/strix
-Stars: ★ 80.6k
+Stars: ★ 80.7k
 What it does: AI agents that pentest your app, confirm findings with proof-of-concepts and suggest fixes.
 Use it when: You want an AI pentest of your own app before release.
 Works with: Local code or URL; Docker
@@ -20,7 +20,7 @@ Install: `curl -sSL https://strix.ai/install | bash`, then `strix --target ./app
 
 ### Shannon
 Link: https://github.com/KeygraphHQ/shannon
-Stars: ★ 54.4k
+Stars: ★ 54.6k
 What it does: Autonomous AI pentester for web apps and APIs: reads your source, finds attack paths and runs real exploits to prove each finding. AGPL; Keygraph sells paid tiers.
 Use it when: You want proof-backed findings on an app you own before it ships.
 Works with: Anthropic, OpenAI, Bedrock and other providers; Docker, Node 22+
@@ -28,7 +28,7 @@ Install: `npx @keygraph/shannon@latest`
 
 ### ARTEX
 Link: https://github.com/BaaRai/ARTEX
-Stars: ★ 42.9k
+Stars: ★ 43.6k
 What it does: Self-hosted, model-agnostic autonomous pentesting system with evidence-backed findings. AGPL.
 Use it when: You want an autonomous pentest of your own systems with proof for every finding.
 Works with: Docker; any model provider
@@ -36,7 +36,7 @@ Install: `git clone https://github.com/BaaRai/ARTEX.git` then `docker compose up
 
 ### Trivy
 Link: https://github.com/aquasecurity/trivy
-Stars: ★ 40.3k
+Stars: ★ 40.4k
 What it does: Finds vulnerable dependencies, misconfigurations and leaked secrets in repos, containers, Kubernetes and IaC; generates SBOMs.
 Use it when: Your assistant adds dependencies or writes Dockerfiles and Terraform, and you want them checked.
 Works with: Repos, images, K8s, IaC, CI
@@ -44,7 +44,7 @@ Install: `brew install trivy`
 
 ### Claude BugHunter
 Link: https://github.com/elementalsouls/Claude-BugHunter
-Stars: ★ 38.7k
+Stars: ★ 38.9k
 What it does: 84 skills and 15 commands for bug hunting and red-team work, built from 681 disclosed reports.
 Use it when: You do authorised bug bounty or red-team work with Claude Code.
 Works with: Claude Code, Codex, OpenCode, Hermes Agent, Antigravity (plain SKILL.md skills)
@@ -76,7 +76,7 @@ Install: `docker run -it --rm -p 8000:8000 opensecurity/mobile-security-framewor
 
 ### Semgrep
 Link: https://github.com/semgrep/semgrep
-Stars: ★ 18.3k
+Stars: ★ 18.4k
 What it does: Fast static analysis with rules that look like the code they match.
 Use it when: You want a pre-merge check on AI-written code, or to hunt every variant of a bug you just fixed.
 Works with: 30+ languages, CI
