@@ -20,7 +20,7 @@ Install: App Store or Google Play
 
 ### ChatterUI
 Link: https://github.com/Vali-98/ChatterUI
-Stars: ★ 3k
+Stars: ★ 3.1k
 What it does: Mobile frontend for LLMs: GGUF models on the device, or Ollama and other APIs, with character chats and full control of samplers and prompt formatting. AGPL.
 Use it when: You want fine-grained control over chats on your phone, on-device or against your own server.
 Works with: Android
