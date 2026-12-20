@@ -18,7 +18,7 @@ Start: Read on GitHub
 
 ### AI Engineering from Scratch
 Link: https://github.com/rohitg00/ai-engineering-from-scratch
-Stars: ★ 83.6k
+Stars: ★ 83.7k
 What it does: 542 lessons in 20 phases: build model internals, retrieval pipelines and agent runtimes yourself, in Python, TypeScript, Rust, Julia and Go.
 Use it when: You want to understand AI engineering by building it, not just calling APIs.
 Works with: Website, your coding agent, or local code
@@ -26,7 +26,7 @@ Start: aiengineeringfromscratch.com, or `npx skills add rohitg00/ai-engineering-
 
 ### AI Agents for Beginners
 Link: https://github.com/microsoft/ai-agents-for-beginners
-Stars: ★ 83.5k
+Stars: ★ 83.6k
 What it does: Microsoft's 18-lesson course on building AI agents.
 Use it when: You are new to building agents.
 Works with: Python
@@ -58,7 +58,7 @@ Start: Read on GitHub
 
 ### Claude Code Best Practice
 Link: https://github.com/shanraisshan/claude-code-best-practice
-Stars: ★ 73.9k
+Stars: ★ 74.2k
 What it does: Practices for moving from vibe coding to agentic engineering with Claude Code.
 Use it when: You use Claude Code daily and want better habits.
 Works with: Claude Code
@@ -66,7 +66,7 @@ Start: Read on GitHub
 
 ### Awesome Claude Code
 Link: https://github.com/hesreallyhim/awesome-claude-code
-Stars: ★ 60.3k
+Stars: ★ 60.4k
 What it does: Curated list of Claude Code resources.
 Use it when: You want more Claude Code tools than this library lists.
 Works with: Claude Code
