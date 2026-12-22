@@ -12,7 +12,7 @@ Install: Download from voicebox.sh
 
 ### whisper.cpp
 Link: https://github.com/ggml-org/whisper.cpp
-Stars: ★ 56.3k
+Stars: ★ 56.4k
 What it does: Local speech-to-text: OpenAI's Whisper models in C/C++, fast on CPU and Apple silicon, no Python.
 Use it when: You need transcripts or subtitles from recordings without sending audio to a cloud API. Pair it with Whisper small below.
 Works with: macOS, Linux, Windows; CPU, Metal, CUDA, Vulkan
@@ -36,7 +36,7 @@ Install: `pip install "earshot[mcp] @ git+https://github.com/Leonxlnx/earshot"`,
 
 ### ACE Music V1 Flash
 Link: https://github.com/ACE-Music/ACE-Music-V1-Flash
-Stars: ★ 7k
+Stars: ★ 7.6k
 What it does: Local song generator from the ACE-Step team: give it a description and lyrics and it streams a full song with vocals; it can write the melody and chords as an editable score first. Runs down to an 8 GB laptop GPU and writes songs faster than they play. New project (December 2026). Code Apache-2.0; the weights use a community licence: free, commercial use included, until yearly revenue passes $500,000; any product built on it must show an "ACE Music" link to acemusic.ai; a service mainly for music generation needs a separate licence; outputs may not train other models.
 Use it when: You want songs or background music made on your own machine, for a game, video or app.
 Works with: macOS (Apple silicon), Windows, Linux; NVIDIA, AMD, Apple silicon, Vulkan or CPU
@@ -52,7 +52,7 @@ Install: `pip install piper-tts`, `python3 -m piper.download_voices en_US-lessac
 
 ### audio.cpp
 Link: https://github.com/0xShug0/audio.cpp
-Stars: ★ 4.9k
+Stars: ★ 5k
 What it does: All-in-one C++ engine for local audio models: text-to-speech, voice cloning, speech recognition, music generation, voice conversion and separation, across 150+ model families, with a CLI, a server API and a web UI.
 Use it when: You want one local tool for many audio models instead of a Python environment per model. Each model keeps its own licence; check its licence list before commercial use.
 Works with: macOS, Linux, Windows; CPU, CUDA, Metal, Vulkan, HIP, SYCL; browser via WebGPU
